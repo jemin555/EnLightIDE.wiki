@@ -11,27 +11,49 @@ Kindly see the beautiful Enlight IDE.
 attractive format:
 
 ✨ Features of EnLight IDE
+
 • 	🌟 Beautiful Interface
+
 EnLight IDE offers a visually appealing and modern design that enhances the coding experience.
+
 • 	🖱️ User-Friendly
+
 Its intuitive layout makes it simple to use, even for beginners.
+
 • 	📘 Easy to Learn
+
 Designed with simplicity in mind, EnLight IDE helps users quickly grasp programming concepts.
+
 • 	💻 Language Support
+
 Exclusively supports Dotweb 5.0 and OakJava 7 (Java 7.0).
+
 • 	🔢 Line Numbering
+
 Provides line numbers to easily locate and fix errors.
+
 • 	🖥️ Dedicated Output Area
+
 Displays only the program’s output in a separate text area.
+
 • 	⚠️ Error Display Panel
+
 Shows errors clearly in a dedicated text area for quick debugging.
+
 • 	📂 Explorer Integration
+
 Clicking on files in the EnLight Explorer instantly displays their contents.
+
 • 	🎨 Syntax Highlighting
+
 Highlights keywords of Dotweb 5.0 and OakJava 7 (Java 7.0) for better readability.
+
 • 	⚙️ Scroll Server Compatibility
+
 Specifically designed to run with Scroll Server.
+
 • 	📁 Project File Support
+
 Recognizes project files with the .res extension, allowing them to be displayed seamlessly within the IDE.
 
  
