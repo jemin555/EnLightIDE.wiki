@@ -2,7 +2,7 @@ Welcome to the EnLightIDE wiki!
 ===============================
 
 
-EnLight IDE is designed to use Dotweb5.0 and OakJava7.0(JAVA7.0) is invented by Wilmix Jemin j in GDollar and Dotweb3.0 programming language at year 2025. This Project takes only 1 week to complete using Dotweb3.0 and GDollar.
+EnLight IDE is designed to use  OakJava7.0(JAVA7.0) is invented by Wilmix Jemin j in GDollar and Dotweb3.0 programming language at year 2025. This Project takes only 1 week to complete using Dotweb3.0 and GDollar.
 
 Kindly see the beautiful Enlight IDE.
 
