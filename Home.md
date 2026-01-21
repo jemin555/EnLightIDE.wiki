@@ -26,7 +26,7 @@ Designed with simplicity in mind, EnLight IDE helps users quickly grasp programm
 
 • 	💻 Language Support
 
-Exclusively supports Dotweb 5.0 and OakJava 7 (Java 7.0).
+Exclusively supports and OakJava7 (Java 7.0).
 
 • 	🔢 Line Numbering
 
